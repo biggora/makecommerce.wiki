@@ -1,1 +1,19 @@
-Welcome to the makecommerce wiki!
+# @biggora/makecommerce Wiki
+
+This wiki is intentionally minimal. The maintained documentation lives in the repository README and package metadata.
+
+## Start Here
+
+- [README](https://github.com/biggora/makecommerce#readme) - install instructions, Node.js usage, resources, NestJS adapter setup, and error handling.
+- [npm package](https://www.npmjs.com/package/@biggora/makecommerce) - published package and version history.
+- [Repository](https://github.com/biggora/makecommerce) - source, issues, releases, and contribution workflow.
+
+## Documentation Map
+
+- Installation: see the README `Install` section.
+- Client setup: see the README `Node.js` section.
+- Resource methods: see the README `Resources` section.
+- NestJS adapter: see the README `NestJS` section.
+- Error handling: see the README `Errors` section.
+
+Please update the README first when behavior, options, or examples change.
