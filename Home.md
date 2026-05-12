@@ -11,7 +11,7 @@ This wiki is intentionally minimal. The maintained documentation lives in the re
 ## Documentation Map
 
 - Installation: see the README `Install` section.
-- Client setup: see the README `Node.js` section.
+- Client setup: see the README `Quick Start: Checkout` section.
 - Resource methods: see the README `Resources` section.
 - NestJS adapter: see the README `NestJS` section.
 - Error handling: see the README `Errors` section.
