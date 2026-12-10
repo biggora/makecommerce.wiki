@@ -2,6 +2,8 @@
 
 This wiki is intentionally minimal. The maintained documentation lives in the repository README and package metadata.
 
+> Reviewed 2026-12-10 against @biggora/makecommerce 1.0.7, published 2026-12-10.
+
 ## Start Here
 
 - [README](https://github.com/biggora/makecommerce#readme) - install instructions, Node.js usage, resources, NestJS adapter setup, and error handling.
@@ -15,5 +17,7 @@ This wiki is intentionally minimal. The maintained documentation lives in the re
 - Resource methods: see the README `Resources` section.
 - NestJS adapter: see the README `NestJS` section.
 - Error handling: see the README `Errors` section.
+
+See the focused wiki pages for [installation](Installation), the [API reference](API-Reference), [FAQ](FAQ), and the [changelog summary](Changelog).
 
 Please update the README first when behavior, options, or examples change.
