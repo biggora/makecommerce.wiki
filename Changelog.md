@@ -1,7 +1,11 @@
 # Changelog summary
 
+## 1.0.8 — 2026-12-17
+
+- Remediated the critical Vite development-server vulnerability and refreshed the dependency lockfile.
+
 ## 1.0.7 — 2026-12-10
 
 - Remediated December development dependency vulnerabilities, including updates to source-map-js, Vite, Nano ID, and Vitest.
 
-The current published release is `1.0.7` (2026-12-10). For release notes and the complete history, see [CHANGELOG.md](https://github.com/biggora/makecommerce/blob/main/CHANGELOG.md) and [GitHub Releases](https://github.com/biggora/makecommerce/releases).
+The current published release is `1.0.8` (2026-12-17). For release notes and the complete history, see [CHANGELOG.md](https://github.com/biggora/makecommerce/blob/main/CHANGELOG.md) and [GitHub Releases](https://github.com/biggora/makecommerce/releases).
