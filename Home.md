@@ -2,7 +2,7 @@
 
 This wiki is intentionally minimal. The maintained documentation lives in the repository README and package metadata.
 
-> Reviewed 2026-12-17 against @biggora/makecommerce 1.0.8, published 2026-12-17.
+> Reviewed 2026-12-18 against repository release 1.0.8. npm currently serves 1.0.7; the 1.0.8 [publish workflow is waiting](https://github.com/biggora/makecommerce/actions/runs/49998231356).
 
 ## Start Here
 
