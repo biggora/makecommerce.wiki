@@ -12,4 +12,4 @@
 
 - Remediated December development dependency vulnerabilities, including updates to source-map-js, Vite, Nano ID, and Vitest.
 
-The current repository release is `1.0.9` (2026-12-22). The latest npm-published release remains `1.0.8` (2026-12-19). For release notes and the complete history, see [CHANGELOG.md](https://github.com/biggora/makecommerce/blob/main/CHANGELOG.md) and [GitHub Releases](https://github.com/biggora/makecommerce/releases).
+The current repository and npm-published release is `1.0.9` (2026-12-22). For release notes and the complete history, see [CHANGELOG.md](https://github.com/biggora/makecommerce/blob/main/CHANGELOG.md) and [GitHub Releases](https://github.com/biggora/makecommerce/releases).
