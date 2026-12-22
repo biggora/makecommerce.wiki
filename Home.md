@@ -2,7 +2,7 @@
 
 This wiki is intentionally minimal. The maintained documentation lives in the repository README and package metadata.
 
-> Reviewed 2026-12-21 against published release 1.0.8 in the repository and npm.
+> Reviewed 2026-12-22 against repository release 1.0.9 and npm-published release 1.0.8.
 
 ## Start Here
 
