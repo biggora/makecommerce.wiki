@@ -1,5 +1,7 @@
 # Installation
 
+> Reviewed 2026-12-24 against @biggora/makecommerce 1.0.9.
+
 Install the published package:
 
 ```bash

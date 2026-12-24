@@ -1,5 +1,7 @@
 # FAQ
 
+> Reviewed 2026-12-24 against @biggora/makecommerce 1.0.9.
+
 ## Which Node.js versions are supported?
 
 Node.js 20 or newer.
